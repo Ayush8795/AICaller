@@ -1,0 +1,50 @@
+Summary recommendation
+- Recommendation: Shortlist for a first-round interview (phone screen).
+- Rationale: The candidate demonstrates strong transferable skills (communication, client-facing experience, scheduling/coordination, CRM and reporting) and technical comfort with Microsoft Office/Power BI and design tools (Canva, Figma) that map well to many Talent Acquisition Intern responsibilities. The candidate lacks formal HR education and explicit recruitment/ATS experience, but the role is an internship where prior HR experience is “a plus, not required,” so the candidate is a reasonable fit.
+
+How the candidate matches the job (mapping to JD)
+- Posting job descriptions & employer branding
+  - Match: Comfortable with content/design tools (Canva, Figma) — useful for creating job posts and employer branding assets.
+- Sourcing candidates (LinkedIn, job boards)
+  - Partial match: No explicit sourcing experience listed, but prior sales/recruiting-adjacent roles show strong use of online channels and CRM; likely learnable.
+- Resume screening and initial phone screens
+  - Strong match: Sales and BD roles required screening leads, conducting calls, and assessing fit; experience in student counselling and client acquisition demonstrates relevant screening/phone-screen skills.
+- Scheduling interviews & coordinating stakeholders
+  - Strong match: Multiple roles list coordination, client communications, onboarding and stakeholder management.
+- Maintaining ATS & recruitment metrics/reporting
+  - Partial/learnable match: Has Microsoft Suite, Excel, Power BI, Power Query — excellent for recruitment reporting. ATS not mentioned explicitly, but CRM experience suggests ability to learn ATS quickly.
+- Employer branding and social media presence
+  - Match: Familiarity with Canva/Figma and social media savviness implied by marketing/product interest.
+- Support other HR tasks / team collaboration
+  - Match: Positions of responsibility (Joint Secretary) and teamwork experience suggest ability to work independently and as part of a team.
+
+Qualifications fit
+- Education: Candidate is completing/has recently completed a B.Tech (April 2025) — JD asks for HR/Business or related; while Chemical Engineering isn’t directly HR, the JD allows “related” and “currently pursuing or recently completed” — acceptable for an internship.
+- Skills: Microsoft Office suite proficiency confirmed; additional strengths include Power BI and Power Query (useful for recruitment metrics), Canva/Figma for branding.
+- Soft skills: Excellent communication, public speaking, leadership, planning and teamwork are demonstrated in experience and positions of responsibility.
+
+Strengths
+- Strong communication and stakeholder management from Business Development and client-facing roles.
+- Good technical ability with Excel, Power BI and reporting — adds value for recruitment metrics.
+- Experience in CRM and onboarding processes maps well to candidate tracking and coordination responsibilities.
+- Experience with content/visual tools (Canva, Figma) supports employer branding tasks.
+- Leadership and event coordination experience indicate strong organizational skills and attention to detail.
+
+Gaps / Risks
+- No explicit HR or talent acquisition experience (sourcing on LinkedIn, ATS usage, job-board posting) listed.
+- Resume does not explicitly mention experience with an ATS — may need training.
+- No explicit experience screening for finance or personal-finance-adjacent roles (though transferable skills exist).
+- Location: JD is for Andheri West, Mumbai. Candidate’s current/previous roles are “Onsite,” but residential location or willingness to relocate is not specified — verify availability and location.
+- Minor resume timeline clarity needed (education end date April 2025; roles in 2024–2025 and 2025–Present — confirm availability and overlapping commitments).
+
+Suggested interview focus/questions
+- Confirm current location and willingness to work onsite in Andheri West, Mumbai.
+- Clarify interest in Talent Acquisition / HR — why apply for this specific role and company?
+- Describe any hands-on experience with LinkedIn/job-boards, candidate sourcing, or posting roles online.
+- Have you used an ATS or any CRM for tracking candidates? If not, how would you approach learning it?
+- Walk me through a time you managed scheduling between multiple stakeholders and how you handled conflicts.
+- Examples of how you have prepared reports or used Excel/Power BI to present metrics.
+- Availability (start date), expected stipend, and weekly hours for internship.
+
+Final decision
+- Shortlist for a phone interview / initial screen. The candidate brings many transferable skills and the technical/reporting strengths that can add immediate value. Key concerns (HR-specific experience and location) can be assessed during the phone screen.
